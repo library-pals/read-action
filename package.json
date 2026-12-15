@@ -27,7 +27,7 @@
     "@types/jest": "^30.0.0",
     "@types/node": "^26.0.1",
     "@vercel/ncc": "^0.44.1",
-    "baseline-browser-mapping": "^2.10.40",
+    "baseline-browser-mapping": "^2.11.43",
     "eslint": "^10.6.0",
     "eslint-plugin-jest": "^29.15.4",
     "globals": "^17.7.0",
